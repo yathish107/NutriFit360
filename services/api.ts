@@ -1,8 +1,9 @@
 
 import * as SecureStore from "expo-secure-store";
 
-// Physical Android phone accesses the computer through its Wi-Fi IP.
-export const API_BASE_URL = "http://192.168.0.187:8000";
+// Production cloud backend hosted on Render.
+export const API_BASE_URL =
+  "https://nutrifit360-backend.onrender.com";
 
 const TOKEN_KEY = "nutrifit360_access_token";
 
